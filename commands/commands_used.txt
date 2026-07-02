@@ -1,0 +1,40 @@
+   33  01_nmap_installed.png
+   34  02_ip_address.png
+   35  03_basic_nmap_scan.png
+   36  04_ssh_service_running.png
+   37  05_nmap_with_ssh.png
+   38  06_service_version_detection.png
+   39  07_aggressive_scan.png
+   40  gh --version
+   41  git push -u origin main
+   42  cd ~/Documents
+   43  mkdir OIBSIP_Cybersecurity_Task2
+   44  cd OIBSIP_Cybersecurity_Task2
+   45  mkdir screenshots
+   46  mkdir report
+   47  mkdir commands
+   48  mkdir firewall_rules
+   49  ls
+   50  cd ~/Documents
+   51  mkdir OIBSIP_Cybersecurity_Task2
+   52  cd OIBSIP_Cybersecurity_Task2
+   53  mkdir screenshots report commands firewall_rules
+   54  ls
+   55  ufw version
+   56  sudo ufw status verbose
+   57  sudo ufw allow 22/tcp
+   58  sudo ufw deny 80/tcp
+   59  sudo ufw enable
+   60  sudo ufw status verbose
+   61  nmap 10.0.2.15
+   62  nmap -sV 10.0.2.15
+   63  sudo ufw status verbose > ufw_status.txt
+   64  cat ufw_status.txt
+   65  cd firewall_rules
+   66  nano ufw_configuration.sh
+   67  chmod +x ufw_configuration.sh
+   68  cd ..
+   69  pwd
+   70  nano README.md
+   71  nano report/Task2_Report.md
+   72  history | tail -40 > commands/commands_used.txt
